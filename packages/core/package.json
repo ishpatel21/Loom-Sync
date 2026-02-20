@@ -1,0 +1,29 @@
+{
+  "name": "@loom-sync/core",
+  "version": "1.0.0",
+  "description": "Shared engine: SQLite worker, CRDT manager, persistence bridge",
+  "type": "module",
+  "exports": {
+    "./db/worker-proxy": "./db/worker-proxy.ts",
+    "./db/sqlite-worker": "./db/sqlite-worker.ts",
+    "./db/schema.sql": "./db/schema.sql",
+    "./sync/crdt-manager": "./sync/crdt-manager.ts",
+    "./sync/persistence": "./sync/persistence.ts",
+    "./types": "./types/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@sqlite.org/sqlite-wasm": "^3.51.2-build6",
+    "yjs": "^13.6.29",
+    "y-websocket": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

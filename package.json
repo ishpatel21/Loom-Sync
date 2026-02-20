@@ -1,0 +1,13 @@
+{
+  "name": "loom-sync",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w apps/web",
+    "dev:server": "npm run start -w apps/server",
+    "build": "npm run build --workspaces"
+  }
+}
