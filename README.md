@@ -2,6 +2,8 @@
 
 A high-performance, privacy-centric productivity tool built on a **Local-First** architecture. By treating the browser as the primary source of truth, Loom-Sync provides zero-latency interactions, robust offline capabilities, and seamless multi-device synchronization.
 
+![App Demo](/docs/images/app-demo.png)
+
 ---
 
 ### 🏗️ The Architecture
